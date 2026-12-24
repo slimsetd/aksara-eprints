@@ -1,0 +1,10 @@
+75ed9171a6fdf4570ba7e4f0d9c9376ee21af6d71447e0588437d86188938a27  lib/aksara_oa/docs/CHANGELOG.md
+3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986  lib/aksara_oa/docs/LICENSES/GPL-3.0.txt
+e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118  lib/aksara_oa/docs/LICENSES/LGPL-3.0.txt
+97f01e74316bf2cd47aaa15f2f5e38207de667dca1312dcbb358b8d30dd101da  lib/aksara_oa/docs/NOTICE.md
+4f2626e3ace0610215461ccc911e9abd2c8a305d2fcab64db1aa3fa8ec318d81  lib/aksara_oa/docs/README.md
+7e170f23a15760ee2d433596d2dd4c9e312e3533c079243c97db0db37872fdd0  lib/epm/aksara_oa/cfg/cfg.d/zz_aksara_oa.pl
+1846edd92935bc3ae371fc71d15fd0238b8c4a97b2c6c35a80013ba1514bd411  lib/epm/aksara_oa/cfg/lang/en/phrases/aksara_oa.xml
+2fedef8d81ab613e446c721f68400b564072934e8fd9d0cef67ea5bd69e0efc4  lib/epm/aksara_oa/cfg/static/style/auto/aksara_oa.css
+0f63ad840afd61690ae1558e3180e6f690e775f62b38b5c39bd5838c0fe83f4c  lib/plugins/EPrints/Plugin/Screen/Aksara.pm
+f405eae4717642d753cf2ec4038cf69eaf557f7a838cd28e440b4466af81a51d  metadata/aksara_oa.xml

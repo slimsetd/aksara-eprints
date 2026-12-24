@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE phrases SYSTEM "entities.dtd">
+<epp:phrases xmlns:epp="http://eprints.org/ep3/phrase" xmlns="http://www.w3.org/1999/xhtml">
+  <epp:phrase id="Plugin/Screen/Aksara:title">AKSARA — Open Access Readiness &amp; Repository Audit</epp:phrase>
+  <epp:phrase id="Plugin/Screen/Aksara:description">Audit published-deposit access, embargo, licence coverage and metadata-only records; export CSV.</epp:phrase>
+</epp:phrases>

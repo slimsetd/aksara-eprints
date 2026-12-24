@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<epm xmlns="http://eprints.org/ep2/data/2.0">
+  <epmid>aksara_oa</epmid>
+  <version>0.2.0</version>
+  <controller>EPMC</controller>
+  <creators>
+    <item><name><family>Saputra</family><given>Dwi Fajar</given></name><id>dwifajar@upnvj.ac.id</id></item>
+    <item><name><family>Team</family><given>Difoss Development</given></name><id>halo@setiadifoss.org</id></item>
+  </creators>
+  <title>AKSARA - Open Access Readiness &amp; Repository Audit for EPrints</title>
+  <description>Administrative read-only access and licence audit for published EPrints deposits. Configured access, verified local storage paths and file presence/size, restricted access, embargo, metadata-only and review categories; deposit-level readiness gap, deposit and file-audit CSV exports. Development preview. Difoss Development Team. Lead Developer: Dwi Fajar Saputra (dwifajar@upnvj.ac.id). Support: halo@setiadifoss.org. Website: https://holding.setiadifoss.org. YouTube: https://youtube.com/@difoss.</description>
+  <requirements>EPrints 3.4.7 with Bazaar enabled; administrator permission. Integration validation required before public release.</requirements>
+  <home_page>https://holding.setiadifoss.org</home_page>
+</epm>

@@ -1,0 +1,32 @@
+/* SPDX-License-Identifier: LGPL-3.0-only */
+.aksara { --tb-ink:#173b38; --tb-border:#d9e4e0; color:var(--tb-ink); text-align:left; font:normal 15px/1.55 system-ui,sans-serif; padding:1.4rem; max-width:100%; box-sizing:border-box; overflow-wrap:anywhere; background:#fff; }
+.aksara h2,.aksara h3 {color:var(--tb-ink); margin:1.5rem 0 .75rem; font-family:inherit; line-height:1.25;}
+.aksara h2 {font-size:1.75rem;margin-top:.4rem}
+.aksara h3 {font-size:1.15rem}
+.aksara p {margin:.6rem 0 1rem}
+.aksara-kicker {letter-spacing:.12em;font-size:.72rem;font-weight:700;color:#52756b}
+.aksara-meta {color:#537067;font-size:.84rem}
+.aksara-cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;margin:1.3rem 0}
+.aksara a.aksara-card {border:1px solid var(--tb-border);border-top:4px solid var(--tb-status);border-radius:8px;padding:1rem;color:var(--tb-ink);background:#fafcfb;text-decoration:none;display:flex;flex-direction:column;gap:4px;min-width:0}
+.aksara-card strong {font-size:1.9rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.aksara-card small {font-size:.75rem;color:#4d635d}
+.aksara-public {--tb-status:#147d68}
+.aksara-embargo {--tb-status:#bd811b}
+.aksara-restricted {--tb-status:#63768d}
+.aksara-metadata {--tb-status:#9caeaa}
+.aksara-review {--tb-status:#ad4949}
+.aksara-bar {display:flex;height:14px;border-radius:7px;background:#e4e9e6;overflow:hidden;margin:1rem 0}
+.aksara-seg {background:var(--tb-status);display:block;flex-shrink:0}
+.aksara-scroll {max-width:100%;overflow-x:auto;margin:0 0 1rem;}
+.aksara-table {border-collapse:collapse;width:100%;font-size:.85rem;text-align:left;min-width:300px;table-layout:auto}
+.aksara-table th,.aksara-table td {padding:9px 12px;border-bottom:1px solid var(--tb-border);vertical-align:top;text-align:left;font-family:inherit}
+.aksara-table th {background:#e8f1ed;font-weight:650;color:#173b38}
+.aksara-table tbody tr:nth-child(even) {background:#f7faf8}
+.aksara-groups {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,450px),1fr));gap:1.4rem}
+.aksara-groups section {min-width:0}
+.aksara-nav {display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:1.1rem 0}
+.aksara a.aksara-download,.aksara a.aksara-link {padding:.65rem .9rem;border-radius:6px;border:1px solid #254c45;text-decoration:none;color:#254c45}
+.aksara a.aksara-download {background:#254c45;color:white}
+.aksara a:focus-visible {outline:3px solid #b98529;outline-offset:3px}
+.aksara-warning {padding:1rem;background:#fff3df;border:1px solid #e0c48b;color:#604418}
+@media(max-width:550px){.aksara{padding:.65rem}.aksara-cards{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}}
