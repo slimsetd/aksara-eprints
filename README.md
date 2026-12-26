@@ -19,7 +19,7 @@ AKSARA is an independent, read-only administrative plugin for EPrints. Developed
 | Unique Cloners (14 days) | 0 |
 | Repository Views (14 days) | 0 |
 
-Release asset counts updated: 2026-12-25 09:02 UTC
+Release asset counts updated: 2026-12-26 08:40 UTC
 Traffic last measured: 2026-12-24 10:24 UTC
 
 Source: GitHub API. Counts cover explicitly uploaded public release assets (including source ZIPs), not GitHub's automatically generated source archives. Git clone and view traffic is a rolling 14-day measure and requires authorized traffic access. These measures do not establish installations or unique users.
