@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 — storage filter stability
+- Fix dashboard rendering when file audit states contain underscores, including size mismatch, unknown size, non-regular files, unsafe paths, remote and storage unverified states.
+- Validate each URL parameter against its allowed values; retain strict page and format checks.
+- Add 14 regression checks (92 automated checks in total).
+- No database schema, deposit, theme or access-classification changes.
+
 ## 0.2.0 — AKSARA identity and readiness gap
 - Rename TERBUKA to AKSARA (package ID: aksara_oa, screen: Aksara).
 - Preserve access, embargo, licence, storage path and CSV audits.

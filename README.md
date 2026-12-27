@@ -1,12 +1,12 @@
 # AKSARA — Open Access Readiness & Repository Audit for EPrints
 
-**Free & open source | v0.2.0 — first public preview | LGPL-3.0-only**
+**Free & open source | v0.2.1 — bug-fix preview | LGPL-3.0-only**
 
 *Beyond Statistics, Towards Verified Accessibility.*
 
 AKSARA is an independent, read-only administrative plugin for EPrints. Developed by the Difoss Development Team, it helps repository managers distinguish access settings from verified local file readiness, and identify deposits that require attention.
 
-[Download AKSARA](https://github.com/slimsetd/aksara-eprints/releases/tag/v0.2.0) · [Detailed documentation](source/lib/aksara_oa/docs/README.md) · [Difoss website](https://holding.setiadifoss.org) · [Subscribe on YouTube](https://youtube.com/@difoss)
+[Download AKSARA](https://github.com/slimsetd/aksara-eprints/releases/tag/v0.2.1) · [Detailed documentation](source/lib/aksara_oa/docs/README.md) · [Difoss website](https://holding.setiadifoss.org) · [Subscribe on YouTube](https://youtube.com/@difoss)
 
 <!-- DIFOSS-DOWNLOADS-START -->
 ## GitHub Usage Statistics
@@ -40,21 +40,23 @@ AKSARA complements usage analytics such as IRStats2. It can help repository admi
 ## Validation and requirements
 
 - EPrints 3.4.7 with the Bazaar ingredient enabled; EPrints administrator access.
-- 78 automated mock checks passed.
+- 92 automated mock checks passed, including 14 new URL-filter and rendering regression checks.
 - The development deployment was tested by the lead developer on a local EPrints 3.4.7 demonstration archive with over 4,000 deposits; dashboard and CSV export were checked.
-- This is the unchanged tested native EPM version 0.2.0, published as a preview. Validate on a test archive before production use; other versions, configurations and custom storage are not certified.
+- Version 0.2.1 fixes a dashboard rendering failure when storage audit filters contain underscore-delimited file states. The original 0.2.0 deployment was tested on the demonstration archive; 0.2.1 passes automated regression checks and native EPM unpack verification. Validate the upgrade on a test archive before production use.
 
 ## Install
 
 Download the EPM and SHA256SUMS.txt from the versioned GitHub release. Verify the EPM's checksum before installing. Back up repository configuration and data. Run the following from the EPrints installation directory as the EPrints service user; replace ARCHIVE_ID and the actual package location.
 
 ```bash
-ingredients/bazaar/tools/epm install /path/to/aksara_oa-0.2.0.epm
+ingredients/bazaar/tools/epm install /path/to/aksara_oa-0.2.1.epm
 ingredients/bazaar/tools/epm enable ARCHIVE_ID aksara_oa
 bin/generate_static ARCHIVE_ID --reload
 ```
 
 Have the system administrator validate and reload/restart Apache as appropriate. Open Admin → Editorial Tools → AKSARA. Test the dashboard and both CSV exports as an administrator; verify editors/ordinary users and anonymous visitors cannot access reports or exports. The storage CSV contains server-side paths; keep it internal.
+
+For an existing AKSARA installation, back up configuration and data, disable AKSARA in every enabled archive, uninstall the old AKSARA package, install the new EPM, enable the intended archives, regenerate static pages and reload Apache. Verify the dashboard and both CSV exports. Do not uninstall unrelated packages.
 
 If migrating from TERBUKA, verify AKSARA before disabling and uninstalling only the legacy package. Do not remove another package or any deposits. To deactivate AKSARA:
 

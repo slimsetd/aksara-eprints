@@ -1,6 +1,6 @@
 # AKSARA — Open Access Readiness & Repository Audit for EPrints
 
-Development version 0.2.0 | Difoss Development Team
+Bug-fix preview version 0.2.1 | Difoss Development Team
 
 AKSARA provides a read-only administrative access audit of the live archive,
 using the EPrints 3.4.7 object API. It does not modify deposits, metadata,
@@ -111,9 +111,8 @@ Handle exported data under institutional policy.
 
 ## Development status
 
-78 automated checks with simulated EPrints object interfaces and temporary physical files passed locally.
-Actual EPrints package build, plugin registration, role restrictions, rendering
-and CSV response must be validated in a live test archive before publication.
+92 automated checks with simulated EPrints object interfaces and temporary physical files passed, including URL filters for every storage state and dashboard rendering with an actual size-mismatch fixture.
+The corrected EPM payload was compared against source by native unpack. Validate plugin registration, role restrictions, live rendering and both CSV exports in a test archive before production use.
 Target version is 3.4.7; other versions and custom security schemes are not
 claimed compatible.
 

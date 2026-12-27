@@ -376,8 +376,13 @@ sub _url {
   my $url=$self->{repository}->config("rel_cgipath")."/users/home?screen=Aksara";
   # All query values come from fixed status/format tokens or validated page numbers.
   for my $key (sort keys %query) {
-    die "Invalid report URL parameter" unless $key =~ /\Aaksara_(?:status|page|format|files|filepage)\z/
-      && $query{$key} =~ /\A[a-z0-9]+\z/;
+    my $value = $query{$key};
+    my $valid = defined($value) && !ref($value) &&
+      ( ($key eq "aksara_status" && ($value eq "all" || exists $LABEL{$value}))
+      || ($key eq "aksara_files" && ($value eq "all" || exists $FILE_LABEL{$value}))
+      || ($key eq "aksara_format" && ($value eq "csv" || $value eq "storagecsv"))
+      || (($key eq "aksara_page" || $key eq "aksara_filepage") && $value =~ /\A[1-9][0-9]{0,5}\z/) );
+    die "Invalid report URL parameter" unless $valid;
     $url.="&$key=$query{$key}";
   }
   return $url;
